@@ -2,7 +2,7 @@
 **Date:** October 2023  
 **Document Type:** Strategic White Paper  
 **Target Audience:** Executive Leadership, HR Directors, Organizational Development Leads  
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
 
 ---
 ## Executive Summary
@@ -180,4 +180,4 @@ By anchoring wellness initiatives in robust scientific evidence, organizations t
 6.  Teasdale, J. D., et al. (2000). Prevention of relapse/recurrence in major depression by mindfulness-based cognitive therapy. *Journal of Consulting and Clinical Psychology*.
 
 ---
-**Formal Citation:** F. Dion, Ph.D. (2023). *The Empirical Case for Mindfulness in the Enterprise: Validated Outcomes in Stress, Performance, and Psychological Safety*. TUOS Press. https://doi.org/10.5281/zenodo.18398782
+**Formal Citation:** Dion Fryson, Ph.D. (2023). *The Empirical Case for Mindfulness in the Enterprise: Validated Outcomes in Stress, Performance, and Psychological Safety*. TUOS Press. https://doi.org/10.5281/zenodo.18398782
